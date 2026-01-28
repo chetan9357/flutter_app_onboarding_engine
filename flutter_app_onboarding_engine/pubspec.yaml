@@ -1,7 +1,7 @@
 name: flutter_app_onboarding_engine
 description: "A new Flutter package project."
 version: 0.0.1
-homepage: https://github.com/chetan9357/flutter_app_onboarding_engine
+homepage: https://github.com/Excelsior-Technologies-Community/flutter_app_onboarding_engine
 
 environment:
   sdk: ^3.8.1
